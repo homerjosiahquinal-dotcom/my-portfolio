@@ -1,0 +1,192 @@
+/* --- 
+   CUSTOM ARCHITECTURAL STYLES 
+   Curated Warm Editorial Palette:
+   - Primary Deep: #1B262C (Rich Ink)
+   - Secondary Accent: #D4A373 (Warm Sand / Ochre)
+   - Accent Light: #FAEDCD (Soft Cream)
+   - Background Light: #FEFAE0 (Linen Soft White)
+   - Text Base: #2B2D42 (Soft Charcoal)
+--- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FAFAF5; /* Organic off-white */
+    color: #2B2D42;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 90px 24px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #1B262C;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+    text-transform: lowercase; /* Human editorial styling element */
+}
+
+/* Custom organic divider instead of a cold geometric line */
+.line {
+    width: 45px;
+    height: 5px;
+    background-color: #D4A373;
+    border: none;
+    margin: 12px auto 40px auto;
+    border-radius: 20px 4px 20px 4px;
+}
+
+/* --- 1. Header & Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(250, 250, 245, 0.92);
+    backdrop-filter: blur(8px); /* Modern frosted look */
+    padding: 25px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #1B262C; /* Distinct structural look */
+}
+
+.navbar .logo {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #1B262C;
+    letter-spacing: -1px;
+}
+
+.navbar .logo span {
+    color: #D4A373;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin-left: 30px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #1B262C;
+    font-weight: 600;
+    font-size: 0.95rem;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.2s ease;
+}
+
+/* Elegant human-authored underline transition effect */
+.navbar nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #D4A373;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.navbar nav ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+    background-color: #1B262C; /* Deep slate base */
+    color: #FAFAF5;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    position: relative;
+    /* Clean linear craft-pattern aesthetic simulated via CSS */
+    border-bottom: 8px solid #D4A373; 
+}
+
+.hero-content h1 {
+    font-size: 3.8rem;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+    line-height: 1.1;
+}
+
+.hero-content .highlight {
+    color: #FAEDCD; /* Cream contrast highlight */
+    background: linear-gradient(180deg, transparent 65%, rgba(212, 163, 115, 0.4) 35%);
+}
+
+.hero-content h2 {
+    font-size: 1.6rem;
+    color: #D4A373;
+    font-weight: 500;
+    text-transform: none;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    max-width: 580px;
+    margin: 0 auto 35px auto;
+    color: #CCD1D9;
+    font-weight: 300;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: #D4A373;
+    color: #1B262C;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+    border: 2px solid #1B262C;
+    box-shadow: 4px 4px 0px #1B262C; /* Hand-drawn hard shadow block trend */
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #1B262C;
+    background-color: #FAEDCD;
+}
+
+/* --- 3. About Me Section --- */
+.about-section {
+    background-color: #FAFAF5;
+}
+
+.about-section p {
+    font-size: 1.2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    color: #333533;
+    font-weight: 400;
+}
+
+/* --- 4. Services & 6. Projects Section --- */
+.services-section, .projects-section {
+    background-color: #F
